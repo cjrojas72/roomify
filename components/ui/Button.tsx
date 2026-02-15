@@ -1,6 +1,6 @@
 import React from "react";
 
-type ButtonVariant = "primary" | "secondary" | "danger" | "ghost";
+type ButtonVariant = "primary" | "secondary" | "danger" | "ghost" | "outline";
 type ButtonSize = "sm" | "md" | "lg";
 
 export interface ButtonProps
@@ -20,6 +20,7 @@ export const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const classes = [
+    "cursor-pointer",
     "btn",
     `btn--${variant}`,
     `btn--${size}`,
