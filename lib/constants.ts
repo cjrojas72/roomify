@@ -18,6 +18,10 @@ export const PROGRESS_STEP = 5;
 export const GRID_OVERLAY_SIZE = "60px 60px";
 export const GRID_COLOR = "#3B82F6";
 
+// File Size Limits
+export const MAX_FILE_SIZE_MB = 10;
+export const MAX_FILE_SIZE_BYTES = MAX_FILE_SIZE_MB * 1024 * 1024;
+
 // HTTP Status Codes
 export const UNAUTHORIZED_STATUSES = [401, 403];
 
